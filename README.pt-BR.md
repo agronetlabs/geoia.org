@@ -1,8 +1,8 @@
-<p align="center"><img src="https://geoia.org/__l5e/assets-v1/fe54c000-a567-44a2-b447-2cb70f2f0012/geoia-medalha.png" width="104" alt="GeoIA"></p>
+<p align="center"><a href="https://geoia.org/"><img src="https://geoia.org/__l5e/assets-v1/fe54c000-a567-44a2-b447-2cb70f2f0012/geoia-medalha.png" width="104" alt="GeoIA"></a></p>
 
 # GeoIA | Inteligência territorial fiscal
 
-[English](README.md) · **Português do Brasil**
+**[geoia.org](https://geoia.org/)** · [English](README.md) · **Português do Brasil**
 
 Quando os dados de um cadastro rural e as imagens de satélite parecem divergir, como decidir quais imóveis merecem uma análise mais detalhada?
 

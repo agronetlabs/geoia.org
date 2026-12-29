@@ -1,8 +1,8 @@
-<p align="center"><img src="https://geoia.org/__l5e/assets-v1/fe54c000-a567-44a2-b447-2cb70f2f0012/geoia-medalha.png" width="104" alt="GeoIA"></p>
+<p align="center"><a href="https://geoia.org/"><img src="https://geoia.org/__l5e/assets-v1/fe54c000-a567-44a2-b447-2cb70f2f0012/geoia-medalha.png" width="104" alt="GeoIA"></a></p>
 
 # GeoIA | Geospatial intelligence for Brazil
 
-**English** · [Português do Brasil](README.pt-BR.md)
+**[geoia.org](https://geoia.org/)** · **English** · [Português do Brasil](README.pt-BR.md)
 
 How do you know which rural properties deserve a closer look when land records and satellite imagery tell different stories?
 
