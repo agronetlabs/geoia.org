@@ -10,19 +10,19 @@ A GeoIA ajuda equipes municipais e profissionais do mercado imobiliário a compa
 
 [Conheça a GeoIA](https://geoia.org/) · [Assista à apresentação](https://geoia.org/video-de-apresentacao) · [Veja como funciona](https://geoia.org/como-funciona)
 
-## Um exemplo de análise
+## Como ler o mapa de Capinópolis, Minas Gerais
 
-Imagine que uma analista da prefeitura esteja examinando um imóvel de **120 hectares**. No mapa de cobertura do solo, aparecem **100 hectares** de pastagem. Os outros 20 merecem um alerta?
+A [página inicial da GeoIA](https://geoia.org/) mostra um imóvel rural de **1.387,45 hectares**. Acompanhe o contorno amarelo sobre a imagem de satélite. Dentro de um único perímetro, aparecem vários talhões e trechos de vegetação.
 
-Os números medem coisas diferentes. O primeiro representa o imóvel inteiro. O segundo representa apenas um tipo de uso do solo. A analista pode investigar a diferença em três passos.
+[![Imagem de satélite de Capinópolis com o imóvel delimitado em amarelo e o painel de camadas à direita](https://geoia.org/assets/mapa-car-capinopolis-lEOWNXsj.jpg)](https://geoia.org/)
 
-| Pergunta | O que conferir |
+| Onde olhar | O que investigar |
 | --- | --- |
-| Estamos olhando para a mesma área? | Comparar o perímetro do Cadastro Ambiental Rural (CAR) com a área coberta pelo mapa. |
-| O que mais existe dentro desse perímetro? | Comparar as classes de cobertura do MapBiomas com imagens Sentinel-2 do mesmo período. Procurar áreas de mata, água ou outros usos. |
-| Quais valores podem ser comparados? | Conferir região, ano e categoria da terra antes de comparar referências do Atlas do Mercado de Terras do INCRA e valores da terra nua (VTN). |
+| Contorno amarelo | Quais talhões ficam dentro do perímetro informado no Cadastro Ambiental Rural (CAR)? |
+| Imagem de satélite e MapBiomas | Como a distribuição dos talhões na imagem se compara à cobertura do solo mapeada no mesmo período? |
+| Hidrografia e áreas protegidas | Em que pontos vale examinar mais de perto a relação entre cursos d’água, áreas de preservação e uso do solo? |
 
-Neste exemplo fictício, a analista identifica 20 hectares de mata. Isso explica a diferença de área. Qualquer conclusão sobre o imposto ainda exige uma análise própria.
+O mapa orienta a investigação. Para concluir algo sobre o valor do imóvel ou sobre obrigações tributárias, a equipe precisa de outras evidências.
 
 ## Por onde começar
 
@@ -33,4 +33,4 @@ Neste exemplo fictício, a analista identifica 20 hectares de mata. Isso explica
 
 [Leandro Lemos · AgroNet Labs](https://github.com/agronetlabs) · [GeoIA](https://geoia.org/)
 
-Esta apresentação pública usa números fictícios. O código da aplicação e os dados operacionais permanecem privados.
+O código da aplicação e os dados operacionais permanecem privados.

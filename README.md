@@ -12,19 +12,19 @@ GeoIA helps Brazilian municipal teams and property professionals compare land re
 
 Product pages are in Brazilian Portuguese.
 
-## A field example
+## Reading the map | Capinópolis, Minas Gerais
 
-Imagine a municipal analyst reviewing a **120-hectare** property. A land-cover map shows **100 hectares** of pasture. Should the analyst flag the remaining 20?
+The [GeoIA homepage](https://geoia.org/) shows a **1,387.45-hectare** rural property in southeastern Brazil. Follow the yellow outline across the satellite image. Several fields and patches of vegetation sit inside a single boundary.
 
-The two figures measure different things. One describes the entire property. The other describes one type of land use. Here’s how an analyst could investigate.
+[![Satellite view of Capinópolis with the property outlined in yellow and map layers on the right](https://geoia.org/assets/mapa-car-capinopolis-lEOWNXsj.jpg)](https://geoia.org/)
 
-| Question | Evidence to compare |
+| Look at | What it helps you ask |
 | --- | --- |
-| Are we looking at the same land? | Check the boundary in Brazil’s Rural Environmental Registry (CAR) against the area covered by the map. |
-| What else is inside the boundary? | Compare MapBiomas land-cover classes with Sentinel-2 imagery from the same period. Look for woodland, water or other uses. |
-| Which values are comparable? | Check the region, year and land category before comparing INCRA land market references and bare land values (VTN). |
+| Yellow outline | Which fields fall within the boundary recorded in Brazil’s Rural Environmental Registry (CAR)? |
+| Satellite imagery and MapBiomas | How does the visible pattern of fields compare with mapped land cover for the same period? |
+| Waterways and conservation layers | Where should a reviewer look more closely at the relationship between watercourses, protected areas and land use? |
 
-In this fictional example, the analyst finds 20 hectares of woodland. That explains the difference in area. Any tax assessment still requires a separate review.
+The map gives an analyst a place to start. Assessing land value or tax obligations requires additional evidence.
 
 ## Explore by role
 
@@ -35,4 +35,4 @@ In this fictional example, the analyst finds 20 hectares of woodland. That expla
 
 [Leandro Lemos · AgroNet Labs](https://github.com/agronetlabs) · [GeoIA](https://geoia.org/)
 
-This public overview uses fictional figures. The application source code and operational data remain private.
+The application source code and operational data remain private.
